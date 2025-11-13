@@ -1,0 +1,6 @@
+{
+  "jest.jestCommandLine": "npm test --",
+  "jest.runMode": "on-demand",
+  "jest.rootPath": ".",
+  "jest.testMatch": ["**/test/**/*.e2e-spec.ts", "**/src/**/*.spec.ts"]
+}
